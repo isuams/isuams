@@ -35,6 +35,14 @@ section: gallery
 
 <!-- Repeat the pattern for subsequent months -->
 
+<h2>December 2026 Photo of the Month</h2>
+<div class="row">
+  <div class="column">
+  	<h3>Weather Photo of the Month</h3>
+    <img src="{{ site.baseurl }}/uploads/PHOTM/2026-2027/Dec_Wx.png?raw=true" alt="December 2026 Wx Photo of Month" style="width:100%">
+  </div>
+</div>
+
 <h2>September 2026 Photos of the Month</h2>
 <div class="row">
   <div class="column">
